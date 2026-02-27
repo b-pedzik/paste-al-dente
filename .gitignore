@@ -1,0 +1,9 @@
+node_modules/
+data/
+.claude/
+.gemini/
+.env
+*.log
+.DS_Store
+PLAN.md
+docs/
